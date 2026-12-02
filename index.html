@@ -1,0 +1,635 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Dra. Kamilla Marques | Advocacia Previdenciária em Cuiabá/MT</title>
+<meta name="description" content="Kamilla Marques Advocacia: escritório especializado em Direito Previdenciário em Cuiabá/MT. Expert em Auxílio-Doença, BPC, aposentadorias e pensão por morte.">
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bordo:#42060F;
+  --bordo-2:#56091A;
+  --vinho:#74182B;
+  --gold:#C6A15B;
+  --gold-2:#E4CD97;
+  --ivory:#FAF6EE;
+  --cream:#F3ECDD;
+  --ink:#2A2126;
+  --muted:#6E5F5C;
+  --line:rgba(198,161,91,.35);
+  --shadow:0 24px 60px rgba(66,6,15,.18);
+  --radius:22px;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Manrope',system-ui,sans-serif;color:var(--ink);background:var(--ivory);line-height:1.6;overflow-x:hidden}
+img{display:block;max-width:100%}
+a{text-decoration:none;color:inherit}
+.wrap{max-width:1180px;margin:0 auto;padding:0 24px}
+h1,h2,h3,.serif{font-family:'Cormorant Garamond',Georgia,serif}
+h1 em,h2 em{font-style:italic;color:var(--gold)}
+section{padding:96px 0}
+.eyebrow{display:inline-flex;align-items:center;gap:10px;font-size:.72rem;font-weight:800;letter-spacing:.28em;text-transform:uppercase;color:var(--vinho)}
+.eyebrow::before{content:"";width:34px;height:1px;background:var(--gold)}
+.sec-head{max-width:720px;margin-bottom:52px}
+.sec-head.center{margin-left:auto;margin-right:auto;text-align:center}
+.sec-head.center .eyebrow::after{content:"";width:34px;height:1px;background:var(--gold)}
+.sec-head h2{font-size:clamp(2rem,4.4vw,3.1rem);font-weight:600;line-height:1.12;margin:16px 0 14px;color:var(--bordo)}
+.sec-head p{color:var(--muted);font-size:1.05rem}
+.btn{display:inline-flex;align-items:center;gap:10px;background:#1FA855;color:#fff;font-weight:700;font-size:.98rem;padding:16px 28px;border-radius:999px;box-shadow:0 14px 30px rgba(31,168,85,.32);transition:transform .25s ease,box-shadow .25s ease;border:0;cursor:pointer}
+.btn:hover{transform:translateY(-2px);box-shadow:0 20px 38px rgba(31,168,85,.38)}
+.btn svg{width:20px;height:20px;fill:#fff;flex:none}
+.btn.gold{background:linear-gradient(135deg,var(--gold),#A9853F);box-shadow:0 14px 30px rgba(198,161,91,.35);color:#fff}
+.microcopy{font-size:.85rem;color:var(--muted);margin-top:14px}
+/* Header */
+header{position:sticky;top:0;z-index:60;background:rgba(66,6,15,.92);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
+.header-in{display:flex;align-items:center;justify-content:space-between;gap:20px;padding:14px 0}
+.brand{display:flex;align-items:center;gap:14px;color:var(--ivory)}
+.mono{width:46px;height:46px;flex:none;display:grid;place-items:center;border:1px solid var(--gold);transform:rotate(45deg);border-radius:10px}
+.mono span{transform:rotate(-45deg);font-family:'Cormorant Garamond',serif;font-weight:700;font-size:1.05rem;color:var(--gold-2);letter-spacing:.04em}
+.brand-name{font-family:'Cormorant Garamond',serif;font-size:1.32rem;font-weight:600;letter-spacing:.14em;line-height:1;color:var(--ivory)}
+.brand-sub{font-size:.6rem;font-weight:800;letter-spacing:.34em;color:var(--gold-2);margin-top:5px}
+nav.main{display:flex;gap:30px}
+nav.main a{color:rgba(250,246,238,.85);font-size:.92rem;font-weight:600;transition:color .2s}
+nav.main a:hover{color:var(--gold-2)}
+.header-cta{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--gold);color:var(--gold-2);padding:10px 20px;border-radius:999px;font-weight:700;font-size:.88rem;transition:background .2s,color .2s}
+.header-cta:hover{background:var(--gold);color:var(--bordo)}
+.header-cta svg{width:17px;height:17px;fill:currentColor}
+.burger{display:none;background:none;border:0;cursor:pointer;padding:8px}
+.burger span{display:block;width:26px;height:2px;background:var(--gold-2);margin:6px 0;border-radius:2px}
+.mobile-nav{display:none;background:var(--bordo);border-top:1px solid var(--line);padding:10px 24px 20px}
+.mobile-nav.open{display:block}
+.mobile-nav a{display:block;color:var(--ivory);padding:12px 0;font-weight:600;border-bottom:1px solid rgba(198,161,91,.18)}
+.mobile-nav a:last-child{border-bottom:0}
+/* Hero */
+.hero{background:radial-gradient(1100px 520px at 85% -10%,rgba(198,161,91,.22),transparent 60%),linear-gradient(160deg,var(--bordo) 0%,var(--bordo-2) 55%,#38040C 100%);color:var(--ivory);padding:84px 0 96px;position:relative;overflow:hidden}
+.hero::after{content:"";position:absolute;inset:auto 0 0 0;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent)}
+.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:60px;align-items:center}
+.hero .eyebrow{color:var(--gold-2)}
+.hero h1{font-size:clamp(2.5rem,5.2vw,4rem);font-weight:600;line-height:1.08;margin:20px 0 18px}
+.hero .subtitle{font-size:1.18rem;font-weight:800;color:#fff}
+.hero .lead{color:rgba(250,246,238,.82);margin:14px 0 30px;max-width:520px}
+.hero .microcopy{color:rgba(250,246,238,.6)}
+.pills{display:flex;flex-wrap:wrap;gap:10px;margin-top:30px}
+.pill{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:999px;padding:9px 16px;font-size:.82rem;font-weight:700;color:var(--gold-2);background:rgba(255,255,255,.04)}
+.pill i{width:6px;height:6px;border-radius:50%;background:var(--gold);flex:none}
+.hero-media{position:relative}
+.arch{position:relative;border-radius:230px 230px var(--radius) var(--radius);overflow:hidden;border:1px solid var(--line);box-shadow:var(--shadow)}
+.arch img{width:100%;height:560px;object-fit:cover;object-position:center 30%}
+.arch-panel{position:absolute;left:0;right:0;bottom:0;padding:44px 28px 20px;background:linear-gradient(180deg,transparent,rgba(56,4,12,.92) 55%);color:var(--ivory)}
+.arch-panel .ap-name{font-family:'Cormorant Garamond',serif;font-size:1.45rem;font-weight:600;letter-spacing:.1em}
+.arch-panel .ap-sub{font-size:.68rem;font-weight:800;letter-spacing:.32em;color:var(--gold-2);margin-top:4px}
+.float-card{position:absolute;background:rgba(250,246,238,.97);color:var(--ink);border-radius:16px;padding:14px 18px;box-shadow:0 18px 40px rgba(0,0,0,.28);border:1px solid rgba(198,161,91,.5);max-width:250px}
+.float-card strong{display:block;font-size:.92rem;color:var(--bordo)}
+.float-card small{color:var(--muted);font-size:.78rem;line-height:1.45;display:block;margin-top:2px}
+.fc-1{top:34px;left:-26px}
+.fc-2{bottom:96px;right:-22px}
+/* Dor */
+.dor{background:var(--ivory)}
+.dor-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.dor-card{background:#fff;border:1px solid #EDE3D2;border-radius:var(--radius);padding:32px 28px;box-shadow:0 10px 30px rgba(66,6,15,.05)}
+.dor-card .num{font-family:'Cormorant Garamond',serif;font-size:2rem;color:var(--gold);font-weight:600}
+.dor-card h3{font-size:1.45rem;font-weight:600;color:var(--bordo);margin:10px 0 8px}
+.dor-card p{color:var(--muted);font-size:.96rem}
+.dor-close{margin-top:34px;text-align:center;font-family:'Cormorant Garamond',serif;font-size:1.5rem;font-style:italic;color:var(--vinho)}
+/* Especialidade */
+.spec{background:linear-gradient(150deg,var(--bordo-2),var(--bordo));color:var(--ivory);position:relative;overflow:hidden}
+.spec::before{content:"";position:absolute;inset:0;background:radial-gradient(700px 300px at 12% 0%,rgba(198,161,91,.18),transparent 60%)}
+.spec-in{position:relative;display:grid;grid-template-columns:auto 1fr auto;gap:34px;align-items:center}
+.spec-badge{width:86px;height:86px;border:1px solid var(--gold);border-radius:50%;display:grid;place-items:center;flex:none}
+.spec-badge svg{width:38px;height:38px;stroke:var(--gold-2);fill:none;stroke-width:1.5}
+.spec h2{font-size:clamp(1.8rem,3.6vw,2.6rem);font-weight:600;line-height:1.15}
+.spec h2 em{color:var(--gold-2)}
+.spec p{color:rgba(250,246,238,.8);margin-top:10px;max-width:640px}
+.spec .eyebrow{color:var(--gold-2)}
+/* Frentes */
+.frentes{background:var(--cream)}
+.frow{display:grid;grid-template-columns:88px 1fr;gap:26px;padding:30px 10px;border-bottom:1px solid #E3D5BC;align-items:start;transition:background .2s}
+.frow:first-of-type{border-top:1px solid #E3D5BC}
+.frow:hover{background:rgba(255,255,255,.5)}
+.frow .fnum{font-family:'Cormorant Garamond',serif;font-size:2.3rem;font-weight:600;color:var(--gold);line-height:1}
+.frow h3{font-size:1.6rem;font-weight:600;color:var(--bordo)}
+.frow p{color:var(--muted);max-width:760px;margin-top:4px}
+/* Sobre */
+.sobre-grid{display:grid;grid-template-columns:.92fr 1.08fr;gap:64px;align-items:start}
+.sobre-media{position:relative}
+.sobre-media .arch img{height:600px;object-fit:cover;object-position:center 18%}
+.sobre-media .fc-1{top:44px;left:-24px}
+.sobre-media .fc-2{bottom:110px;right:-20px}
+.sobre-txt h2{font-size:clamp(2rem,4.4vw,3rem);font-weight:600;line-height:1.12;color:var(--bordo);margin:16px 0 18px}
+.sobre-txt p{color:var(--muted);margin-bottom:16px;font-size:1.02rem}
+.sobre-txt p strong{color:var(--ink)}
+.office-strip{margin-top:26px;border-radius:var(--radius);overflow:hidden;border:1px solid #EDE3D2;box-shadow:0 14px 34px rgba(66,6,15,.08)}
+.office-strip img{width:100%;height:230px;object-fit:cover;object-position:center 22%}
+.office-strip figcaption{background:#fff;padding:14px 20px;font-size:.9rem;color:var(--muted)}
+.office-strip figcaption strong{color:var(--bordo)}
+/* Diferenciais */
+.dif{background:var(--ivory);padding-top:0}
+.dif-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.dif-card{border:1px solid #EDE3D2;border-radius:var(--radius);padding:28px 24px;background:#fff}
+.dif-card .ic{width:52px;height:52px;border-radius:14px;background:var(--cream);display:grid;place-items:center;margin-bottom:16px}
+.dif-card .ic svg{width:26px;height:26px;stroke:var(--vinho);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.dif-card h3{font-size:1.3rem;font-weight:600;color:var(--bordo);margin-bottom:6px}
+.dif-card p{color:var(--muted);font-size:.93rem}
+/* Como funciona */
+.steps{background:var(--bordo);color:var(--ivory)}
+.steps .sec-head h2{color:var(--ivory)}
+.steps .sec-head p{color:rgba(250,246,238,.72)}
+.steps .eyebrow{color:var(--gold-2)}
+.steps-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
+.step{border:1px solid var(--line);border-radius:var(--radius);padding:28px 24px;background:rgba(255,255,255,.03)}
+.step .snum{font-family:'Cormorant Garamond',serif;font-size:2.2rem;color:var(--gold);font-weight:600}
+.step h3{font-size:1.35rem;font-weight:600;margin:8px 0 6px}
+.step p{color:rgba(250,246,238,.72);font-size:.93rem}
+/* FAQ */
+.faq-list{max-width:860px;margin:0 auto}
+.faq-item{background:#fff;border:1px solid #EDE3D2;border-radius:18px;margin-bottom:14px;overflow:hidden}
+.faq-item button{width:100%;display:flex;justify-content:space-between;align-items:center;gap:16px;background:none;border:0;cursor:pointer;text-align:left;padding:22px 26px;font-family:'Manrope',sans-serif;font-weight:800;font-size:1rem;color:var(--bordo)}
+.faq-item button .arr{flex:none;width:30px;height:30px;border-radius:50%;border:1px solid var(--gold);display:grid;place-items:center;color:var(--vinho);font-size:1.05rem;transition:transform .3s}
+.faq-item.open button .arr{transform:rotate(45deg)}
+.faq-body{display:none;padding:0 26px 24px;color:var(--muted);font-size:.97rem}
+.faq-item.open .faq-body{display:block}
+/* Contato */
+.contato{background:var(--cream)}
+.contato-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:start}
+.contato h2{font-size:clamp(2rem,4.4vw,3rem);font-weight:600;line-height:1.12;color:var(--bordo);margin:16px 0 14px}
+.contato .intro{color:var(--muted);margin-bottom:28px}
+.c-card{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid #EDE3D2;border-radius:16px;padding:18px 20px;margin-bottom:14px}
+.c-card .ic{width:44px;height:44px;flex:none;border-radius:12px;background:var(--cream);display:grid;place-items:center}
+.c-card .ic svg{width:22px;height:22px;stroke:var(--vinho);fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.c-card strong{display:block;color:var(--bordo);font-size:.95rem}
+.c-card span{color:var(--muted);font-size:.93rem}
+form{background:#fff;border:1px solid #EDE3D2;border-radius:var(--radius);padding:34px;box-shadow:0 18px 44px rgba(66,6,15,.07)}
+form h3{font-size:1.55rem;font-weight:600;color:var(--bordo);margin-bottom:6px}
+form .fsub{color:var(--muted);font-size:.92rem;margin-bottom:22px}
+.field{margin-bottom:16px}
+.field label{display:block;font-size:.82rem;font-weight:800;letter-spacing:.04em;color:var(--bordo);margin-bottom:7px}
+.field input,.field select,.field textarea{width:100%;border:1px solid #DECFB2;border-radius:12px;padding:13px 15px;font-family:'Manrope',sans-serif;font-size:.97rem;color:var(--ink);background:var(--ivory);outline:none;transition:border-color .2s}
+.field input:focus,.field select:focus,.field textarea:focus{border-color:var(--gold)}
+.field textarea{resize:vertical;min-height:104px}
+form .btn{width:100%;justify-content:center}
+form .microcopy{text-align:center}
+/* Float + footer */
+.wa-float{position:fixed;right:22px;bottom:22px;z-index:70;width:60px;height:60px;border-radius:50%;background:#1FA855;display:grid;place-items:center;box-shadow:0 16px 34px rgba(31,168,85,.4);transition:transform .25s}
+.wa-float:hover{transform:scale(1.07)}
+.wa-float svg{width:30px;height:30px;fill:#fff}
+footer{background:#2E0309;color:rgba(250,246,238,.75);padding:56px 0 34px}
+.footer-grid{display:flex;flex-wrap:wrap;gap:34px;justify-content:space-between;align-items:flex-start}
+footer .brand-name{color:var(--ivory)}
+footer nav{display:flex;gap:24px;flex-wrap:wrap}
+footer nav a{font-size:.92rem;font-weight:600}
+footer nav a:hover{color:var(--gold-2)}
+.footer-base{border-top:1px solid rgba(198,161,91,.2);margin-top:36px;padding-top:22px;font-size:.84rem;color:rgba(250,246,238,.5);display:flex;flex-wrap:wrap;gap:10px;justify-content:space-between}
+@media(max-width:1020px){
+  .hero-grid,.sobre-grid,.contato-grid{grid-template-columns:1fr}
+  .dif-grid,.steps-grid{grid-template-columns:repeat(2,1fr)}
+  .dor-grid{grid-template-columns:1fr}
+  .spec-in{grid-template-columns:1fr;text-align:left}
+  .arch img{height:480px}
+  .sobre-media .arch img{height:520px}
+  .fc-1{left:10px}.fc-2{right:10px}
+  .sobre-media .fc-1{left:10px}.sobre-media .fc-2{right:10px}
+}
+@media(max-width:760px){
+  nav.main,.header-cta{display:none}
+  .burger{display:block}
+  section{padding:68px 0}
+  .hero{padding:60px 0 72px}
+  .arch img{height:420px}
+  .frow{grid-template-columns:52px 1fr;gap:16px}
+  .dif-grid,.steps-grid{grid-template-columns:1fr}
+  form{padding:26px 22px}
+  .brand-name{font-size:1.1rem}
+}
+</style>
+</head>
+<body>
+
+<header>
+  <div class="wrap header-in">
+    <a class="brand" href="#inicio" aria-label="Kamilla Marques Advocacia">
+      <span class="mono"><span>KM</span></span>
+      <span>
+        <span class="brand-name">KAMILLA MARQUES</span>
+        <span class="brand-sub" style="display:block">ADVOCACIA PREVIDENCIÁRIA</span>
+      </span>
+    </a>
+    <nav class="main">
+      <a href="#frentes">Áreas</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#duvidas">Dúvidas</a>
+      <a href="#contato">Contato</a>
+    </nav>
+    <a class="header-cta" href="https://wa.me/5565999253320" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413"/></svg>
+      WhatsApp
+    </a>
+    <button class="burger" id="burger" aria-label="Abrir menu" aria-expanded="false"><span></span><span></span><span></span></button>
+  </div>
+  <nav class="mobile-nav" id="mobileNav">
+    <a href="#frentes">Áreas de atuação</a>
+    <a href="#sobre">Sobre</a>
+    <a href="#duvidas">Dúvidas frequentes</a>
+    <a href="#contato">Contato</a>
+    <a href="https://wa.me/5565999253320" target="_blank" rel="noopener">Falar no WhatsApp</a>
+  </nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="inicio">
+  <div class="wrap hero-grid">
+    <div>
+      <span class="eyebrow">Advocacia Previdenciária · Cuiabá/MT</span>
+      <h1>O seu benefício do INSS tratado com <em>estratégia</em> e atenção.</h1>
+      <p class="subtitle">Escritório especializado em Direito Previdenciário.</p>
+      <p class="lead">A Dra. Kamilla Marques dedica o escritório inteiro a uma só área: o seu direito perante o INSS. Atendimento direto, análise cuidadosa do seu caso e acompanhamento em cada etapa, sem promessas vazias.</p>
+      <a class="btn" href="https://wa.me/5565999253320" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413"/></svg>
+        Falar com a Dra. Kamilla
+      </a>
+      <p class="microcopy">Atendimento pelo WhatsApp. A primeira conversa serve para entender o seu caso.</p>
+      <div class="pills">
+        <span class="pill"><i></i>Especialista em Previdenciário</span>
+        <span class="pill"><i></i>Expert em Auxílio-Doença</span>
+        <span class="pill"><i></i>Cuiabá/MT</span>
+      </div>
+    </div>
+    <div class="hero-media">
+      <div class="arch">
+        <img src="escritorio.jpg" alt="Escritório da Kamilla Marques Advocacia em Cuiabá, com a parede bordô e a marca KM">
+        <div class="arch-panel">
+          <div class="ap-name">KAMILLA MARQUES</div>
+          <div class="ap-sub">ADVOCACIA PREVIDENCIÁRIA</div>
+        </div>
+      </div>
+      <div class="float-card fc-1">
+        <strong>Expert em Auxílio-Doença</strong>
+        <small>Benefício por Incapacidade Temporária</small>
+      </div>
+      <div class="float-card fc-2">
+        <strong>Escritório próprio</strong>
+        <small>R. 10, Quadra 55, Casa 18 · Cuiabá/MT</small>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- DOR -->
+<section class="dor">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Como você pode estar se sentindo</span>
+      <h2>Quando o INSS diz não, a sua vida não pode <em>parar</em>.</h2>
+      <p>São situações que a Dra. Kamilla vê todos os dias no escritório. Se alguma delas é a sua, existe um caminho para organizar o seu caso.</p>
+    </div>
+    <div class="dor-grid">
+      <div class="dor-card">
+        <div class="num">01</div>
+        <h3>Benefício negado ou parado</h3>
+        <p>Você fez o pedido, esperou meses e recebeu uma negativa, ou o processo simplesmente não anda. Cada caso tem um motivo, e cada motivo pede uma resposta.</p>
+      </div>
+      <div class="dor-card">
+        <div class="num">02</div>
+        <h3>Sem poder trabalhar</h3>
+        <p>Uma doença ou um acidente tiraram a sua capacidade de trabalho, e com ela a renda da casa. É justamente para esse momento que existe o benefício por incapacidade.</p>
+      </div>
+      <div class="dor-card">
+        <div class="num">03</div>
+        <h3>Documentos e prazos confusos</h3>
+        <p>Cartas do INSS, laudos, perícias e prazos que ninguém explica direito. Organizar essa papelada é o primeiro passo para o seu caso avançar.</p>
+      </div>
+    </div>
+    <p class="dor-close">O trabalho da Dra. Kamilla é transformar essa confusão em um plano claro para o seu caso.</p>
+  </div>
+</section>
+
+<!-- ESPECIALIDADE -->
+<section class="spec">
+  <div class="wrap spec-in">
+    <div class="spec-badge">
+      <svg viewBox="0 0 24 24"><path d="M20.8 8.6c-.4-1-1.3-1.6-2.3-1.6h-1.2V5.4A2.4 2.4 0 0 0 14.9 3h-5.8a2.4 2.4 0 0 0-2.4 2.4V7H5.5c-1 0-1.9.6-2.3 1.6L2 12l1.2 3.4c.4 1 1.3 1.6 2.3 1.6h13c1 0 1.9-.6 2.3-1.6L22 12l-1.2-3.4Z" opacity="0"/><path d="M12 21c-4.5-1.6-7-4.6-7-9V6.2C5 5.5 5.4 5 6.1 4.8L11 3.6c.6-.2 1.4-.2 2 0l4.9 1.2c.7.2 1.1.7 1.1 1.4V12c0 4.4-2.5 7.4-7 9Z"/><path d="M8.8 12.1l2.2 2.2 4.2-4.4"/></svg>
+    </div>
+    <div>
+      <span class="eyebrow">Especialidade da casa</span>
+      <h2>Auxílio-Doença: a <em>expertise</em> declarada da Dra. Kamilla.</h2>
+      <p>O Benefício por Incapacidade Temporária é o coração do escritório: casos de quem está temporariamente incapaz de trabalhar e precisa do benefício para atravessar o tratamento com dignidade e segurança.</p>
+    </div>
+    <a class="btn gold" href="https://wa.me/5565999253320" target="_blank" rel="noopener">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413"/></svg>
+      Contar o meu caso
+    </a>
+  </div>
+</section>
+
+<!-- FRENTES -->
+<section class="frentes" id="frentes">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Áreas de atuação</span>
+      <h2>Um escritório inteiro dedicado ao <em>previdenciário</em>.</h2>
+      <p>Além do Auxílio-Doença, o escritório atua nas principais demandas de benefícios do INSS:</p>
+    </div>
+    <div class="frow">
+      <div class="fnum">01</div>
+      <div>
+        <h3>BPC Idoso</h3>
+        <p>Benefício de prestação continuada para idosos em situação de vulnerabilidade. Análise dos requisitos, da renda familiar e de toda a documentação do pedido.</p>
+      </div>
+    </div>
+    <div class="frow">
+      <div class="fnum">02</div>
+      <div>
+        <h3>BPC Pessoa com Deficiência</h3>
+        <p>Benefício assistencial para pessoas com deficiência em situação de vulnerabilidade, com avaliação cuidadosa de cada requisito previsto em lei.</p>
+      </div>
+    </div>
+    <div class="frow">
+      <div class="fnum">03</div>
+      <div>
+        <h3>Aposentadoria por Invalidez</h3>
+        <p>Para quem está permanentemente incapaz de trabalhar. Construção do caso com laudos, histórico de contribuições e acompanhamento completo do pedido.</p>
+      </div>
+    </div>
+    <div class="frow">
+      <div class="fnum">04</div>
+      <div>
+        <h3>Aposentadorias em geral</h3>
+        <p>Aposentadoria por idade, por tempo de contribuição e regras de transição, com conferência detalhada do seu histórico junto ao INSS.</p>
+      </div>
+    </div>
+    <div class="frow">
+      <div class="fnum">05</div>
+      <div>
+        <h3>Pensão por Morte</h3>
+        <p>Orientação e requerimento do benefício para dependentes, com atenção aos documentos e aos prazos de cada situação familiar.</p>
+      </div>
+    </div>
+    <div class="frow">
+      <div class="fnum">06</div>
+      <div>
+        <h3>Planejamento Previdenciário</h3>
+        <p>Estudo do seu histórico de contribuições para decidir o melhor momento e o melhor caminho para a sua aposentadoria.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SOBRE -->
+<section id="sobre">
+  <div class="wrap sobre-grid">
+    <div class="sobre-media">
+      <div class="arch">
+        <img src="foto-kamilla.jpg" alt="Dra. Kamilla Marques, advogada previdenciarista">
+        <div class="arch-panel">
+          <div class="ap-name">DRA. KAMILLA MARQUES</div>
+          <div class="ap-sub">ADVOGADA PREVIDENCIARISTA</div>
+        </div>
+      </div>
+      <div class="float-card fc-1">
+        <strong>Especializada em Previdenciário</strong>
+        <small>Um escritório dedicado a uma só área</small>
+      </div>
+      <div class="float-card fc-2">
+        <strong>Cuiabá/MT</strong>
+        <small>Atendimento no escritório e pelo WhatsApp</small>
+      </div>
+    </div>
+    <div class="sobre-txt">
+      <span class="eyebrow">Sobre</span>
+      <h2>Quem cuida do seu caso é a <em>Dra. Kamilla</em>.</h2>
+      <p>A <strong>Kamilla Marques Advocacia</strong> nasceu de uma decisão clara: atender uma única área, o Direito Previdenciário, e atender bem. Nada de um pouco de tudo: o escritório vive de benefícios do INSS, todos os dias.</p>
+      <p>Reconhecida pela expertise em <strong>Auxílio-Doença</strong>, o Benefício por Incapacidade Temporária, a Dra. Kamilla acompanha pessoalmente cada caso, da primeira conversa ao andamento do pedido, explicando cada etapa com calma e transparência.</p>
+      <p>Quem procura o escritório encontra uma advogada que conhece a realidade de quem depende do INSS: trabalhadores afastados, idosos e famílias inteiras esperando uma resposta.</p>
+      <figure class="office-strip">
+        <img src="escritorio.jpg" alt="Interior do escritório da Kamilla Marques Advocacia, com a parede bordô e a marca KM dourada">
+        <figcaption><strong>O escritório em Cuiabá:</strong> R. 10, Quadra 55, Casa 18. Atendimento presencial com a conversa combinada antes pelo WhatsApp.</figcaption>
+      </figure>
+    </div>
+  </div>
+</section>
+
+<!-- DIFERENCIAIS -->
+<section class="dif">
+  <div class="wrap">
+    <div class="dif-grid">
+      <div class="dif-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="8.5"/><circle cx="12" cy="12" r="3.5"/></svg></div>
+        <h3>Só previdenciário</h3>
+        <p>O escritório é especializado em Direito Previdenciário. Foco total nos benefícios do INSS.</p>
+      </div>
+      <div class="dif-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 20.5C7 16.5 3.5 13.2 3.5 9.3 3.5 6.4 5.7 4.5 8.2 4.5c1.5 0 3 .8 3.8 2 .8-1.2 2.3-2 3.8-2 2.5 0 4.7 1.9 4.7 4.8 0 3.9-3.5 7.2-8.5 11.2Z"/><path d="M6 12h4l1.5-3 2 5L15 12h3"/></svg></div>
+        <h3>Expert em Auxílio-Doença</h3>
+        <p>A incapacidade temporária para o trabalho é a expertise declarada da Dra. Kamilla.</p>
+      </div>
+      <div class="dif-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M21 11.5a8.5 8.5 0 0 1-12.4 7.5L3 21l2-5.6A8.5 8.5 0 1 1 21 11.5Z"/><path d="M8.5 10.5h7M8.5 13.5h4.5"/></svg></div>
+        <h3>Atendimento direto</h3>
+        <p>Quem analisa o seu caso e conversa com você é a própria Dra. Kamilla, do início ao fim.</p>
+      </div>
+      <div class="dif-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M4 21V8.5L12 4l8 4.5V21"/><path d="M9.5 21v-6h5v6"/><path d="M2.5 21h19"/></svg></div>
+        <h3>Escritório próprio</h3>
+        <p>Estrutura própria em Cuiabá para receber você com calma, com a conversa marcada pelo WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- COMO FUNCIONA -->
+<section class="steps">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Como funciona</span>
+      <h2>Do primeiro contato ao <em>andamento</em> do seu caso.</h2>
+      <p>Um processo simples e transparente, para você saber exatamente onde o seu caso está.</p>
+    </div>
+    <div class="steps-grid">
+      <div class="step">
+        <div class="snum">1</div>
+        <h3>Primeira conversa</h3>
+        <p>Você chama no WhatsApp e conta o que está acontecendo com o seu benefício.</p>
+      </div>
+      <div class="step">
+        <div class="snum">2</div>
+        <h3>Análise do caso</h3>
+        <p>A Dra. Kamilla examina os seus documentos e o histórico do pedido junto ao INSS.</p>
+      </div>
+      <div class="step">
+        <div class="snum">3</div>
+        <h3>Estratégia definida</h3>
+        <p>Você entende os caminhos possíveis, os documentos necessários e os próximos passos.</p>
+      </div>
+      <div class="step">
+        <div class="snum">4</div>
+        <h3>Acompanhamento</h3>
+        <p>O escritório conduz o requerimento e mantém você informado em cada etapa.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section id="duvidas">
+  <div class="wrap">
+    <div class="sec-head center">
+      <span class="eyebrow">Dúvidas frequentes</span>
+      <h2>Perguntas de quem depende do <em>INSS</em>.</h2>
+    </div>
+    <div class="faq-list">
+      <div class="faq-item">
+        <button type="button">O INSS negou o meu benefício. E agora?<span class="arr">+</span></button>
+        <div class="faq-body">A negativa não é necessariamente o fim do caminho. É possível analisar o motivo da decisão, reunir novos documentos e buscar a revisão do pedido pelas vias adequadas. Na primeira conversa, a Dra. Kamilla avalia o que aconteceu com o seu caso e quais são os próximos passos.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button">Quem tem direito ao BPC?<span class="arr">+</span></button>
+        <div class="faq-body">De forma geral, o BPC é destinado a idosos a partir de 65 anos e a pessoas com deficiência que estejam em situação de vulnerabilidade, conforme os critérios da lei. Cada situação precisa de uma análise própria, sem promessas: é exatamente isso que a primeira conversa faz.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button">Quanto tempo demora o meu caso?<span class="arr">+</span></button>
+        <div class="faq-body">O prazo varia conforme o tipo de benefício e a fila de análise do INSS, e seria desonesto prometer uma data. O compromisso do escritório é conduzir o seu caso sem atrasos da nossa parte e manter você informado sobre cada movimentação.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button">Quais documentos devo levar na primeira conversa?<span class="arr">+</span></button>
+        <div class="faq-body">Documento com foto, CPF, a carta ou o protocolo do INSS, se você tiver, laudos e atestados médicos recentes e a carteira de trabalho. Se faltar alguma coisa, não se preocupe: a conversa serve justamente para organizar o que você já tem.</div>
+      </div>
+      <div class="faq-item">
+        <button type="button">Como faço para agendar?<span class="arr">+</span></button>
+        <div class="faq-body">É só chamar no WhatsApp pelo botão desta página. Você conta o seu caso, a Dra. Kamilla faz a primeira análise e combina o atendimento no escritório, no endereço R. 10, Quadra 55, Casa 18, em Cuiabá.</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTATO -->
+<section class="contato" id="contato">
+  <div class="wrap contato-grid">
+    <div>
+      <span class="eyebrow">Contato</span>
+      <h2>Vamos olhar o seu <em>caso</em>?</h2>
+      <p class="intro">Conte o que está acontecendo com o seu benefício. Quem responde e analisa a sua mensagem é a própria Dra. Kamilla.</p>
+      <div class="c-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a12 12 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg></div>
+        <div><strong>WhatsApp</strong><span>(65) 99925-3320</span></div>
+      </div>
+      <div class="c-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><path d="M12 21s-6.5-5.4-6.5-10.2A6.5 6.5 0 0 1 12 4a6.5 6.5 0 0 1 6.5 6.8C18.5 15.6 12 21 12 21Z"/><circle cx="12" cy="10.8" r="2.3"/></svg></div>
+        <div><strong>Endereço</strong><span>R. 10, Quadra 55, Casa 18, Cuiabá/MT</span></div>
+      </div>
+      <div class="c-card">
+        <div class="ic"><svg viewBox="0 0 24 24"><rect x="3.5" y="3.5" width="17" height="17" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1" fill="currentColor"/></svg></div>
+        <div><strong>Instagram</strong><span>@kamillamarques_prev</span></div>
+      </div>
+    </div>
+    <form id="formContato" novalidate>
+      <h3>Conte o seu caso</h3>
+      <p class="fsub">Preencha e envie: a mensagem chega pronta no WhatsApp da Dra. Kamilla.</p>
+      <div class="field">
+        <label for="f-nome">Seu nome *</label>
+        <input id="f-nome" name="nome" type="text" placeholder="Como podemos te chamar?" required>
+      </div>
+      <div class="field">
+        <label for="f-fone">Seu telefone ou WhatsApp</label>
+        <input id="f-fone" name="telefone" type="tel" placeholder="(65) 90000-0000">
+      </div>
+      <div class="field">
+        <label for="f-assunto">Assunto</label>
+        <select id="f-assunto" name="assunto">
+          <option>Auxílio-Doença (Benefício por Incapacidade Temporária)</option>
+          <option>BPC Idoso</option>
+          <option>BPC Pessoa com Deficiência</option>
+          <option>Aposentadoria por Invalidez</option>
+          <option>Aposentadorias em geral</option>
+          <option>Pensão por Morte</option>
+          <option>Planejamento Previdenciário</option>
+          <option>Outro assunto</option>
+        </select>
+      </div>
+      <div class="field">
+        <label for="f-msg">Sua mensagem</label>
+        <textarea id="f-msg" name="mensagem" placeholder="Conte um pouco do que está acontecendo com o seu benefício."></textarea>
+      </div>
+      <button class="btn" type="submit">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413"/></svg>
+        Enviar pelo WhatsApp
+      </button>
+      <p class="microcopy">Sem compromisso. A primeira conversa serve para entender o seu caso.</p>
+    </form>
+  </div>
+</section>
+
+<a class="wa-float" href="https://wa.me/5565999253320" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
+  <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413"/></svg>
+</a>
+
+<footer>
+  <div class="wrap">
+    <div class="footer-grid">
+      <a class="brand" href="#inicio">
+        <span class="mono"><span>KM</span></span>
+        <span>
+          <span class="brand-name">KAMILLA MARQUES</span>
+          <span class="brand-sub" style="display:block">ADVOCACIA PREVIDENCIÁRIA</span>
+        </span>
+      </a>
+      <nav>
+        <a href="#frentes">Áreas</a>
+        <a href="#sobre">Sobre</a>
+        <a href="#duvidas">Dúvidas</a>
+        <a href="#contato">Contato</a>
+        <a href="https://www.instagram.com/kamillamarques_prev" target="_blank" rel="noopener">Instagram</a>
+      </nav>
+    </div>
+    <div class="footer-base">
+      <span>Kamilla Marques Advocacia · R. 10, Quadra 55, Casa 18, Cuiabá/MT</span>
+      <span>Direito Previdenciário · Auxílio-Doença · BPC · Aposentadorias</span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var burger = document.getElementById('burger');
+  var mobileNav = document.getElementById('mobileNav');
+  burger.addEventListener('click', function(){
+    var open = mobileNav.classList.toggle('open');
+    burger.setAttribute('aria-expanded', open ? 'true' : 'false');
+  });
+  mobileNav.querySelectorAll('a').forEach(function(a){
+    a.addEventListener('click', function(){
+      mobileNav.classList.remove('open');
+      burger.setAttribute('aria-expanded','false');
+    });
+  });
+  document.querySelectorAll('.faq-item button').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      btn.parentElement.classList.toggle('open');
+    });
+  });
+  var form = document.getElementById('formContato');
+  form.addEventListener('submit', function(e){
+    e.preventDefault();
+    var nome = document.getElementById('f-nome').value.trim();
+    var fone = document.getElementById('f-fone').value.trim();
+    var assunto = document.getElementById('f-assunto').value;
+    var msg = document.getElementById('f-msg').value.trim();
+    if(!nome){
+      document.getElementById('f-nome').focus();
+      return;
+    }
+    var linhas = [];
+    linhas.push('Olá, Dra. Kamilla! Meu nome é ' + nome + '.');
+    if(fone){ linhas.push('Meu telefone: ' + fone + '.'); }
+    linhas.push('Assunto: ' + assunto + '.');
+    if(msg){ linhas.push(msg); }
+    var url = 'https://wa.me/5565999253320?text=' + encodeURIComponent(linhas.join('\n'));
+    window.open(url, '_blank');
+  });
+})();
+</script>
+</body>
+</html>
